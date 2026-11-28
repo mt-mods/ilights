@@ -131,7 +131,7 @@ if core.get_modpath("digilines") then
 		}
 	end
 
-	function digiline_on_punch(pos, node, puncher, pointed_thing)
+	function digiline_on_punch(pos, _node, puncher)
 		if is_protected(pos, puncher) then
 			return
 		end
@@ -154,7 +154,7 @@ end
 
 -- turn on/off
 
-function ilights.toggle_light(pos, node, clicker, itemstack, pointed_thing)
+function ilights.toggle_light(pos, node, clicker)
 	if is_protected(pos, clicker) then
 		return
 	end
