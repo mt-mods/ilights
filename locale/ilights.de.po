@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-21 20:22-0500\n"
-"PO-Revision-Date: 2026-12-07 05:55+0000\n"
+"PO-Revision-Date: 2026-12-07 11:21+0000\n"
 "Language-Team: German <https://translate.luanti.ch/projects/mt-mods/ilights/"
 "de/>\n"
 "Language: de\n"
@@ -20,7 +20,7 @@ msgstr ""
 
 #: init.lua:145
 msgid "Proceed"
-msgstr ""
+msgstr "Fortfahren"
 
 #: init.lua:148
 msgid "Channel"
@@ -28,4 +28,4 @@ msgstr "Kanal"
 
 #: init.lua:181
 msgid "Industrial Light"
-msgstr ""
+msgstr "Industrielicht"
